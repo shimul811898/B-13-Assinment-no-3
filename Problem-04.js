@@ -27,7 +27,7 @@ function gonoVote(array) {
     }   
 
 }
-// console.log(gonoVote(["ha", "na", "ha"])); // true
+console.log(gonoVote(["ha", "na", "ha"])); // true
 
 
 
